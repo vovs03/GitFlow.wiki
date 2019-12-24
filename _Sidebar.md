@@ -1,1 +1,1 @@
-- [Fixed](Fixed)
+- [Fixed](https://github.com/vovs03/GitFlow/wiki/Fixed-once-remembered-forever.)
